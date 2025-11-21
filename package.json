@@ -1,0 +1,14 @@
+{
+  "name": "readmehero",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "description": "Gerador de banner bonito para README com SVG e PNG, zero dependências.",
+  "scripts": {
+    "serve": "node src/server.js",
+    "start": "npm run serve"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

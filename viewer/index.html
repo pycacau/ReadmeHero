@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReadmeHero</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">
+      <div class="logo">⭐</div>
+      <div class="title">ReadmeHero</div>
+      <div class="tagline">Crie banners bonitos para seu README</div>
+    </div>
+    <div class="actions toolbar">
+      <button id="theme" class="btn">Tema</button>
+      <button id="downloadSvg" class="btn">Baixar SVG</button>
+      <button id="downloadPng" class="btn">Baixar PNG</button>
+      <button id="copyMd" class="btn">Copiar Markdown</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="controls">
+      <div class="field"><label>Estilo</label>
+        <select id="style" class="select">
+          <option value="aurora">Aurora</option>
+          <option value="waves">Waves</option>
+          <option value="grid">NeonGrid</option>
+          <option value="glass">Glass</option>
+          <option value="minimal">Minimal</option>
+        </select>
+      </div>
+      <div class="field"><label>Título</label><input id="title" class="input" value="ReadmeHero"></div>
+      <div class="field"><label>Subtítulo</label><input id="subtitle" class="input" value="Banners bonitos, simples e úteis"></div>
+      <div class="field"><label>Emoji/Icone</label><input id="emoji" class="input" value="🚀"></div>
+      <div class="grid2">
+        <div class="field"><label>Cor A</label><input id="colorA" class="input" type="color" value="#7c3aed"></div>
+        <div class="field"><label>Cor B</label><input id="colorB" class="input" type="color" value="#22d3ee"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label>Largura</label><input id="width" class="input" type="number" value="1200"></div>
+        <div class="field"><label>Altura</label><input id="height" class="input" type="number" value="400"></div>
+      </div>
+    </section>
+    <section class="preview">
+      <div class="preview-head">Preview</div>
+      <div class="preview-canvas" id="previewCanvas"></div>
+    </section>
+  </main>
+  <footer class="footer">Feito com ReadmeHero • Zero dependências</footer>
+  <script src="/app.js"></script>
+  <script>0</script>
+</body>
+</html>
